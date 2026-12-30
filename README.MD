@@ -242,7 +242,7 @@ My main interests are **SaaS, business software, automation, AI integration and 
 
 💻 **GitHub:** [github.com/JG-silv](https://github.com/JG-silv)
 
-🌐 **Website:** 
+🌐 **Website:** [github.com/JG-silv](https://github.com/JG-silv)
 
 💼 **Email:** dev.jg.jar@gmail.com
 
