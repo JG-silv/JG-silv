@@ -242,7 +242,7 @@ My main interests are **SaaS, business software, automation, AI integration and 
 
 💻 **GitHub:** [github.com/JG-silv](https://github.com/JG-silv)
 
-🌐 **Website:** [zurcdev.com.br](https://zurcdev.com.br)
+🌐 **Website:** 
 
 💼 **Email:** dev.jg.jar@gmail.com
 
