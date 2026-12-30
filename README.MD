@@ -8,6 +8,30 @@ My work combines **frontend, backend, databases, integrations and AI-assisted de
 
 ---
 
+## Selected projects
+
+### [Frota · Fleet management](https://github.com/JG-silv/javaEE-fleets-control-system)
+
+- **My role.** I built the Java EE MVC application for registering and listing vehicles and drivers, using JSP, Servlets, Hibernate, and MySQL.
+- **How to verify.** Follow the Tomcat and MySQL setup, then register a sample vehicle and driver and check that both appear in their lists. [Local setup](https://github.com/JG-silv/javaEE-fleets-control-system#como-executar)
+
+### [Locadora · Car rental registration](https://github.com/JG-silv/javaJS-car-rental-registration)
+
+- **My role.** I implemented the JavaScript rental registration flow, simulated sign-in, IndexedDB storage, and the IBGE data integration for Brazilian states.
+- **How to verify.** Start the local web server, register a rental with sample data, and reload the page to check what was saved in the browser. [Local setup](https://github.com/JG-silv/javaJS-car-rental-registration#como-executar)
+
+### [Catálogo · Product catalog](https://github.com/JG-silv/projeto-react-com-typescript)
+
+- **My role.** For my TypeScript course capstone, I built the React frontend with Copilot assistance. I integrated the catalog with a Node.js API and implemented product browsing, filtering, and sorting.
+- **How to verify.** Browse and filter products in the public demo, or follow the repository instructions to run the type check and production build locally. [Live demo](https://projeto-react-com-typescript.vercel.app/) · [Local setup](https://github.com/JG-silv/projeto-react-com-typescript#executar)
+
+### [Estoque · Inventory management](https://github.com/JG-silv/projeto-angular-step)
+
+- **My role.** For my Angular course capstone, I built the inventory dashboard, reactive product search and forms, and route guards for the simulated admin workflow.
+- **How to verify.** In the `ANGULAR - Projeto Final` directory, run `npm install` and `npm start`, then try the inventory dashboard at `http://localhost:4200`. Run `npm test -- --watch=false` for the test suite. [Local setup and routes](https://github.com/JG-silv/projeto-angular-step/tree/main/ANGULAR%20-%20Projeto%20Final#como-executar)
+
+---
+
 ## 🧠 About Me
 
 I'm a **Full Stack Software Developer** with experience developing web platforms, business systems, SaaS products, mobile applications and automation workflows.
